@@ -1,9 +1,3 @@
-title: Movie Plate
-date: 2017-03-07 18:00:00
-tags: [react,react-native]
-categories: [前端,Js,Native]
----
-
 # MoviePlate
 
 ### 背景
